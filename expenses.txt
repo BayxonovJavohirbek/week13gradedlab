@@ -1,0 +1,2 @@
+money|10000.0|acsvdf
+cars|1000000.0|svdbf

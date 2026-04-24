@@ -1,0 +1,5 @@
+What is a database|Place where you can store your data
+What is OOP?|Object-Oriented Programming
+For what JavaFx is used for?|To make frontend part of project
+What is encapsulation?|Hiding internal data and providing access through methods
+What is an interface?|A contract that defines methods a class must implement
